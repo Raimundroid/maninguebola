@@ -852,7 +852,7 @@ const matchesData = [
     date: "2026-06-07", // ISO Format
     time: "14:30",
     status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
-    venue: "Estadio da Luz",
+    venue: "Estádio da Luz",
     info: "CNP 2026 - Jornada 6", // Optional extra info
     competitionId: "pande",
     // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
@@ -1031,7 +1031,7 @@ const matchesData = [
     time: "14:30",
     status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
     venue: "Campo de Luído",
-    info: "CNP 2026 - Jornada 8 || F. de Comparrência", // Optional extra info
+    info: "CNP 2026 - Jornada 8 || F. de Comparência", // Optional extra info
     competitionId: "pande",
     // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
     homeScorers: [],
@@ -1498,8 +1498,12 @@ const matchesData = [
     info: "CNP 2026 - Jornada 13", // Optional extra info
     competitionId: "pande",
     // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
-    homeScorers: [],
-    awayScorers: [],
+    homeScorers: ["Ângelo Arlindo 51'"],
+    awayScorers: [
+      "Alexandre André (65', 81')",
+      "Tomás Antônio (70', 74', 89')",
+      "Amade Jeremias (83')",
+    ],
   },
   {
     id: 74,
@@ -1514,8 +1518,12 @@ const matchesData = [
     info: "CNP 2026 - Jornada 13", // Optional extra info
     competitionId: "pande",
     // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
-    homeScorers: [],
-    awayScorers: [],
+    homeScorers: [
+      "Joaquím Fabião (12', (P) 90'+2')",
+      "Hilordêncio (21',35',42')",
+      "Dário Mapungue 73'",
+    ],
+    awayScorers: ["Leo Justino 57'"],
   },
   {
     id: 75,
@@ -1531,7 +1539,7 @@ const matchesData = [
     competitionId: "pande",
     // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
     homeScorers: [],
-    awayScorers: [],
+    awayScorers: ["Anselmo Pedro"],
   },
   {
     id: 76,
@@ -1546,8 +1554,8 @@ const matchesData = [
     info: "CNP 2026 - Jornada 13", // Optional extra info
     competitionId: "pande",
     // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
-    homeScorers: [],
-    awayScorers: [],
+    homeScorers: ["Selton da Delfina (2x)", "Pastamo David"],
+    awayScorers: ["Muanima Francisco (2x)"],
   },
   {
     id: 77,
@@ -1563,7 +1571,7 @@ const matchesData = [
     competitionId: "pande",
     // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
     homeScorers: [],
-    awayScorers: [],
+    awayScorers: ["José Simão"],
   },
   {
     id: 78,
@@ -1578,15 +1586,120 @@ const matchesData = [
     info: "CNP 2026 - Jornada 13", // Optional extra info
     competitionId: "pande",
     // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
-    homeScorers: [],
-    awayScorers: [],
+    homeScorers: ["Jeremias 78'"],
+    awayScorers: ["Obadias (9',20')"],
   },
 
   // ---------------------------- CNP 2026 Round 14 ---------------------------------
+   {
+    id: 79,
+    homeTeamId: "teamBebado",
+    awayTeamId: "associacaoDesportivaPande",
+    homeScore: 1, // Only for live/finished
+    awayScore: 0,
+    date: "2026-08-22", // ISO Format
+    time: "14:30",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo Central de Pande",
+    info: "CNP 2026 - Jornada 14", // Optional extra info
+    competitionId: "pande",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+   /* homeScorers: ["Jeremias 78'"],
+    awayScorers: ["Obadias (9',20')"], */
+  },
+   {
+    id: 80,
+    homeTeamId: "UDChimedje",
+    awayTeamId: "kakanavasFC",
+    homeScore: 1, // Only for live/finished
+    awayScore: 3,
+    date: "2026-08-22", // ISO Format
+    time: "14:30",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Estádio da Luz",
+    info: "CNP 2026 - Jornada 14", // Optional extra info
+    competitionId: "pande",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+   /* homeScorers: ["Jeremias 78'"],
+    awayScorers: ["Obadias (9',20')"], */
+  },
+   {
+    id: 81,
+    homeTeamId: "realChibuca",
+    awayTeamId: "rebentaFogo",
+    homeScore: 1, // Only for live/finished
+    awayScore: 0,
+    date: "2026-08-22", // ISO Format
+    time: "14:30",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mazino",
+    info: "CNP 2026 - Jornada 14", // Optional extra info
+    competitionId: "pande",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+   /* homeScorers: ["Jeremias 78'"],
+    awayScorers: ["Obadias (9',20')"], */
+  },
+  {
+    id: 82,
+    homeTeamId: "SFCSave",
+    awayTeamId: "bingaFC",
+    homeScore: 4, // Only for live/finished
+    awayScore: 3,
+    date: "2026-08-23", // ISO Format
+    time: "14:30",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Save",
+    info: "CNP 2026 - Jornada 14", // Optional extra info
+    competitionId: "pande",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+   /* homeScorers: ["Jeremias 78'"],
+    awayScorers: ["Obadias (9',20')"], */
+  },
+    {
+    id: 83,
+    homeTeamId: "kingOfJungle",
+    awayTeamId: "onzeIrmaos",
+    homeScore: 1, // Only for live/finished
+    awayScore: 0,
+    date: "2026-08-23", // ISO Format
+    time: "14:30",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Luido",
+    info: "CNP 2026 - Jornada 14", // Optional extra info
+    competitionId: "pande",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+   /* homeScorers: ["Jeremias 78'"],
+    awayScorers: ["Obadias (9',20')"], */
+  },
+    {
+    id: 83,
+    homeTeamId: "machacameFC",
+    awayTeamId: "UDMaluvane",
+    homeScore: 1, // Only for live/finished
+    awayScore: 1,
+    date: "2026-08-23", // ISO Format
+    time: "14:30",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Machacame",
+    info: "CNP 2026 - Jornada 14", // Optional extra info
+    competitionId: "pande",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+   /* homeScorers: ["Jeremias 78'"],
+    awayScorers: ["Obadias (9',20')"], */
+  },
+   // ---------------------------- CNP 2026 Round 15 ---------------------------------
+   
+    // ---------------------------- CNP 2026 Round 16 ---------------------------------
+     // ---------------------------- CNP 2026 Round 17 ---------------------------------
+      // ---------------------------- CNP 2026 Round 18 ---------------------------------
+       // ---------------------------- CNP 2026 Round 19 ---------------------------------
+        // ---------------------------- CNP 2026 Round 20 ---------------------------------
+         // ---------------------------- CNP 2026 Round 21 ---------------------------------
+         // ---------------------------- CNP 2026 Round 22 ---------------------------------
 
   // UDChimedje, kakanavasFC, rebentaFogo, bingaFC, realChibuca, onzeIrmaos, teamBebado, associacaoDesportivaPande, SFCSave, kingOfJungle, UDMaluvane, machacameFC
 
-  // da Revolução Luído Mazino Colonga Save Machacame Muzazayila Stadium Central de Pande
+  // da Revolução Luído Mazino Colonga Save Machacame Muzazayila Stadium Central de Pande Estádio da Luz
 
   // ================================================================
   // ================ Jogos do "Campeonato de Nova Mambone" ================
@@ -3477,10 +3590,1438 @@ const matchesData = [
   },
 
   // ---------------------------- CFNM 2026 Round 16 ---------------------------------
+   {
+    id: -118,
+    homeTeamId: "CDMaxaquene",
+    awayTeamId: "escolaBola",
+    homeScore: 3, // Only for live/finished
+    awayScore: 1,
+    date: "2026-09-05", // ISO Format
+    time: "14:30",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo das Palmeiras",
+    info: "CFNM 2026 - Jornada 16", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -119,
+    homeTeamId: "primeiroMaio",
+    awayTeamId: "FCBatata",
+    homeScore: 0, // Only for live/finished
+    awayScore: 3,
+    date: "2026-09-05", // ISO Format
+    time: "14:30",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mussanga",
+    info: "CFNM 2026 - Jornada 16", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+     {
+    id: -120,
+    homeTeamId: "desportivoB",
+    awayTeamId: "juventusMacomba",
+    homeScore: 2, // Only for live/finished
+    awayScore: 4,
+    date: "2026-09-05", // ISO Format
+    time: "14:30",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Matasse",
+    info: "CFNM 2026 - Jornada 16", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },{
+    id: -121,
+    homeTeamId: "costaSol",
+    awayTeamId: "ligaDesportiva",
+    homeScore: 1, // Only for live/finished
+    awayScore: 4,
+    date: "2026-09-05", // ISO Format
+    time: "14:30",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Chimunda",
+    info: "CFNM 2026 - Jornada 16", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+  {
+    id: -122,
+    homeTeamId: "sagradoCJesus",
+    awayTeamId: "sulSave",
+    homeScore: 2, // Only for live/finished
+    awayScore: 1,
+    date: "2026-09-06", // ISO Format
+    time: "14:30",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Doane",
+    info: "CFNM 2026 - Jornada 16", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -123,
+    homeTeamId: "sportingMaluvane",
+    awayTeamId: "desportivoA",
+    homeScore: 1, // Only for live/finished
+    awayScore: 4,
+    date: "2026-09-06", // ISO Format
+    time: "14:30",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Muzazayila Stadiu ",
+    info: "CFNM 2026 - Jornada 16", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -124,
+    homeTeamId: "FCMahave",
+    awayTeamId: "benficaJenga",
+    homeScore: 2, // Only for live/finished
+    awayScore: 1,
+    date: "2026-09-06", // ISO Format
+    time: "14:30",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mahave",
+    info: "CFNM 2026 - Jornada 16", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -125,
+    homeTeamId: "PFCMussassa",
+    awayTeamId: "FCMataula",
+    homeScore: 2, // Only for live/finished
+    awayScore: 0,
+    date: "2026-09-06", // ISO Format
+    time: "14:30",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo das Palmeiras",
+    info: "CFNM 2026 - Jornada 16", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
 
-  // ligaDesportiva sportingMaluvane benficaJenga CDMaxaquene juventusMacomba sulSave PFCMussassa FCBatata desportivoA  sagradoCJesus primeiroMaio FCMataula costaSol escolaBola FCMahave desportivoB
+    // ---------------------------- CFNM 2026 Round 17 ---------------------------------
+     {
+    id: -126,
+    homeTeamId: "desportivoA",
+    awayTeamId: "PFCMussassa",
+    homeScore: 3, // Only for live/finished
+    awayScore: 1,
+    date: "2026-09-12", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Matasse",
+    info: "CFNM 2026 - Jornada 17", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -127,
+    homeTeamId: "FCMataula",
+    awayTeamId: "sagradoCJesus",
+    homeScore: 0, // Only for live/finished
+    awayScore: 3,
+    date: "2026-09-12", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mataula",
+    info: "CFNM 2026 - Jornada 17", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -128,
+    homeTeamId: "juventusMacomba",
+    awayTeamId: "costaSol",
+    homeScore: 5, // Only for live/finished
+    awayScore: 0,
+    date: "2026-09-12", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Macomba",
+    info: "CFNM 2026 - Jornada 17", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+  {
+    id: -129,
+    homeTeamId: "sulSave",
+    awayTeamId: "desportivoB",
+    homeScore: 3, // Only for live/finished
+    awayScore: 1,
+    date: "2026-09-12", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Jenga",
+    info: "CFNM 2026 - Jornada 17", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+  {
+    id: -130,
+    homeTeamId: "ligaDesportiva",
+    awayTeamId: "FCMahave",
+    homeScore: 4, // Only for live/finished
+    awayScore: 0,
+    date: "2026-09-13", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo das Palmeiras",
+    info: "CFNM 2026 - Jornada 17", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+  {
+    id: -131,
+    homeTeamId: "benficaJenga",
+    awayTeamId: "CDMaxaquene",
+    homeScore: 1, // Only for live/finished
+    awayScore: 4,
+    date: "2026-09-13", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Jenga",
+    info: "CFNM 2026 - Jornada 17", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+  {
+    id: -132,
+    homeTeamId: "escolaBola",
+    awayTeamId: "primeiroMaio",
+    homeScore: 1, // Only for live/finished
+    awayScore: 3,
+    date: "2026-09-13", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mataula",
+    info: "CFNM 2026 - Jornada 17", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+    {
+    id: -133,
+    homeTeamId: "FCBatata",
+    awayTeamId: "sportingMaluvane",
+    homeScore: 2, // Only for live/finished
+    awayScore: 0,
+    date: "2026-09-13", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Batata",
+    info: "CFNM 2026 - Jornada 17", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   // ---------------------------- CFNM 2026 Round 18 ---------------------------------
+    {
+    id: -134,
+    homeTeamId: "costaSol",
+    awayTeamId: "escolaBola",
+    homeScore: 1, // Only for live/finished
+    awayScore: 3,
+    date: "2026-09-19", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Chimunda",
+    info: "CFNM 2026 - Jornada 18", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+    {
+    id: -135,
+    homeTeamId: "juventusMacomba",
+    awayTeamId: "benficaJenga",
+    homeScore: 2, // Only for live/finished
+    awayScore: 1,
+    date: "2026-09-19", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Macomba",
+    info: "CFNM 2026 - Jornada 18", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -136,
+    homeTeamId: "desportivoB",
+    awayTeamId: "ligaDesportiva",
+    homeScore: 1, // Only for live/finished
+    awayScore: 2,
+    date: "2026-09-19", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Matasse",
+    info: "CFNM 2026 - Jornada 18", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+  {
+    id: -137,
+    homeTeamId: "PFCMussassa",
+    awayTeamId: "sagradoCJesus",
+    homeScore: 2, // Only for live/finished
+    awayScore: 2,
+    date: "2026-09-19", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo das Palmeiras",
+    info: "CFNM 2026 - Jornada 18", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+    {
+    id: -138,
+    homeTeamId: "sportingMaluvane",
+    awayTeamId: "sulSave",
+    homeScore: 1, // Only for live/finished
+    awayScore: 0,
+    date: "2026-09-20", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Muzazayila Stadium",
+    info: "CFNM 2026 - Jornada 18", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -139,
+    homeTeamId: "primeiroMaio",
+    awayTeamId: "FCMataula",
+    homeScore: 1, // Only for live/finished
+    awayScore: 1,
+    date: "2026-09-20", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mussanga",
+    info: "CFNM 2026 - Jornada 18", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+    {
+    id: -140,
+    homeTeamId: "CDMaxaquene",
+    awayTeamId: "desportivoA",
+    homeScore: 1, // Only for live/finished
+    awayScore: 0,
+    date: "2026-09-20", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo das Palmeiras",
+    info: "CFNM 2026 - Jornada 18", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -141,
+    homeTeamId: "FCMahave",
+    awayTeamId: "FCBatata",
+    homeScore: 1, // Only for live/finished
+    awayScore: 1,
+    date: "2026-09-20", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mahave",
+    info: "CFNM 2026 - Jornada 18", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
 
-  // Matasse das Palmeiras Macomba Mahave Chimunda Mussanga Muzazayila Stadium Jenga Batata Mataula Doane
+  // ---------------------------- CFNM 2026 Round 19 ---------------------------------
+         {
+    id: -142,
+    homeTeamId: "PFCMussassa",
+    awayTeamId: "desportivoB",
+    homeScore: 2, // Only for live/finished
+    awayScore: 1,
+    date: "2026-09-26", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo das Palmeiras",
+    info: "CFNM 2026 - Jornada 19", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -143,
+    homeTeamId: "escolaBola",
+    awayTeamId: "juventusMacomba",
+    homeScore: 0, // Only for live/finished
+    awayScore: 2,
+    date: "2026-09-26", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mataula",
+    info: "CFNM 2026 - Jornada 19", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -144,
+    homeTeamId: "benficaJenga",
+    awayTeamId: "ligaDesportiva",
+    homeScore: 2, // Only for live/finished
+    awayScore: 7,
+    date: "2026-09-26", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Jenga",
+    info: "CFNM 2026 - Jornada 19", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -145,
+    homeTeamId: "FCBatata",
+    awayTeamId: "costaSol",
+    homeScore: 6, // Only for live/finished
+    awayScore: 0,
+    date: "2026-09-26", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Batata",
+    info: "CFNM 2026 - Jornada 19", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -146,
+    homeTeamId: "sagradoCJesus",
+    awayTeamId: "sportingMaluvane",
+    homeScore: 1, // Only for live/finished
+    awayScore: 1,
+    date: "2026-09-27", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Doane",
+    info: "CFNM 2026 - Jornada 19", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+    {
+    id: -147,
+    homeTeamId: "sulSave",
+    awayTeamId: "primeiroMaio",
+    homeScore: 0, // Only for live/finished
+    awayScore: 1,
+    date: "2026-09-27", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Jenga",
+    info: "CFNM 2026 - Jornada 19", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -148,
+    homeTeamId: "FCMataula",
+    awayTeamId: "CDMaxaquene",
+    homeScore: 2, // Only for live/finished
+    awayScore: 4,
+    date: "2026-09-27", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mataula",
+    info: "CFNM 2026 - Jornada 19", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -149,
+    homeTeamId: "desportivoA",
+    awayTeamId: "FCMahave",
+    homeScore: 4, // Only for live/finished
+    awayScore: 1,
+    date: "2026-09-27", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Matasse",
+    info: "CFNM 2026 - Jornada 19", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+
+
+  // ---------------------------- CFNM 2026 Round 20 ---------------------------------
+
+   {
+    id: -150,
+    homeTeamId: "FCMahave",
+    awayTeamId: "FCMataula",
+    homeScore: 0, // Only for live/finished
+    awayScore: 0,
+    date: "2026-10-03", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mahave",
+    info: "CFNM 2026 - Jornada 20", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -151,
+    homeTeamId: "CDMaxaquene",
+    awayTeamId: "sulSave",
+    homeScore: 2, // Only for live/finished
+    awayScore: 2,
+    date: "2026-10-03", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo das Palmeiras",
+    info: "CFNM 2026 - Jornada 20", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -152,
+    homeTeamId: "primeiroMaio",
+    awayTeamId: "sagradoCJesus",
+    homeScore: 2, // Only for live/finished
+    awayScore: 0,
+    date: "2026-10-03", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mussanga",
+    info: "CFNM 2026 - Jornada 20", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -153,
+    homeTeamId: "costaSol",
+    awayTeamId: "desportivoA",
+    homeScore: 0, // Only for live/finished
+    awayScore: 11,
+    date: "2026-10-03", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Mazive Stadium",
+    info: "CFNM 2026 - Jornada 20", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+  {
+    id: -154,
+    homeTeamId: "ligaDesportiva",
+    awayTeamId: "escolaBola",
+    homeScore: 4, // Only for live/finished
+    awayScore: 0,
+    date: "2026-10-04", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo das Palmeiras",
+    info: "CFNM 2026 - Jornada 20", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -155,
+    homeTeamId: "juventusMacomba",
+    awayTeamId: "FCBatata",
+    homeScore: 0, // Only for live/finished
+    awayScore: 2,
+    date: "2026-10-04", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Macomba",
+    info: "CFNM 2026 - Jornada 20", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -156,
+    homeTeamId: "desportivoB",
+    awayTeamId: "benficaJenga",
+    homeScore: 2, // Only for live/finished
+    awayScore: 1,
+    date: "2026-10-04", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Matasse",
+    info: "CFNM 2026 - Jornada 20", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+  {
+    id: -157,
+    homeTeamId: "sportingMaluvane",
+    awayTeamId: "PFCMussassa",
+    homeScore: 2, // Only for live/finished
+    awayScore: 0,
+    date: "2026-10-04", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Muzazayila Stadium",
+    info: "CFNM 2026 - Jornada 20", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+  // ---------------------------- CFNP 2026 Round 21 ---------------------------------
+ {
+    id: -158,
+    homeTeamId: "PFCMussassa",
+    awayTeamId: "primeiroMaio",
+    homeScore: 1, // Only for live/finished
+    awayScore: 3,
+    date: "2026-10-10", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo das Palmeiras",
+    info: "CFNM 2026 - Jornada 21", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -159,
+    homeTeamId: "desportivoB",
+    awayTeamId: "sportingMaluvane",
+    homeScore: 1, // Only for live/finished
+    awayScore: 3,
+    date: "2026-10-10", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Matasse",
+    info: "CFNM 2026 - Jornada 21", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -160,
+    homeTeamId: "FCBatata",
+    awayTeamId: "ligaDesportiva",
+    homeScore: 0, // Only for live/finished
+    awayScore: 3,
+    date: "2026-10-10", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Batata",
+    info: "CFNM 2026 - Jornada 21", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -161,
+    homeTeamId: "escolaBola",
+    awayTeamId: "benficaJenga",
+    homeScore: 1, // Only for live/finished
+    awayScore: 2,
+    date: "2026-10-10", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mataula",
+    info: "CFNM 2026 - Jornada 21", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+  {
+    id: -162,
+    homeTeamId: "sagradoCJesus",
+    awayTeamId: "CDMaxaquene",
+    homeScore: 2, // Only for live/finished
+    awayScore: 1,
+    date: "2026-10-11", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Macomba",
+    info: "CFNM 2026 - Jornada 21", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+    {
+    id: -163,
+    homeTeamId: "desportivoA",
+    awayTeamId: "juventusMacomba",
+    homeScore: 1, // Only for live/finished
+    awayScore: 1,
+    date: "2026-10-11", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Matasse",
+    info: "CFNM 2026 - Jornada 21", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -164,
+    homeTeamId: "sulSave",
+    awayTeamId: "FCMahave",
+    homeScore: 3, // Only for live/finished
+    awayScore: 2,
+    date: "2026-10-11", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Jenga",
+    info: "CFNM 2026 - Jornada 21", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+     {
+    id: -165,
+    homeTeamId: "FCMataula",
+    awayTeamId: "costaSol",
+    homeScore: 2, // Only for live/finished
+    awayScore: 1,
+    date: "2026-10-11", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mataula",
+    info: "CFNM 2026 - Jornada 21", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+
+ // ---------------------------- CFNP 2026 Round 22 ---------------------------------
+
+   {
+    id: -166,
+    homeTeamId: "costaSol",
+    awayTeamId: "sulSave",
+    homeScore: 0, // Only for live/finished
+    awayScore: 1,
+    date: "2026-10-17", // ISO Format
+    time: "15:00",
+    status: "canceled", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Mazive Stadium",
+    info: "CFNM 2026 - Jornada 22", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+  {
+    id: -167,
+    homeTeamId: "FCMahave",
+    awayTeamId: "sagradoCJesus",
+    homeScore: 0, // Only for live/finished
+    awayScore: 8,
+    date: "2026-10-17", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mahave",
+    info: "CFNM 2026 - Jornada 22", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+  {
+    id: -168,
+    homeTeamId: "desportivoB",
+    awayTeamId: "escolaBola",
+    homeScore: 3, // Only for live/finished
+    awayScore: 2,
+    date: "2026-10-17", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Matasse",
+    info: "CFNM 2026 - Jornada 22", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+ {
+    id: -169,
+    homeTeamId: "primeiroMaio",
+    awayTeamId: "sportingMaluvane",
+    homeScore: 1, // Only for live/finished
+    awayScore: 1,
+    date: "2026-10-17", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mussanga",
+    info: "CFNM 2026 - Jornada 22", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -170,
+    homeTeamId: "benficaJenga",
+    awayTeamId: "FCBatata",
+    homeScore: 0, // Only for live/finished
+    awayScore: 0,
+    date: "2026-10-18", // ISO Format
+    time: "15:00",
+    status: "canceled", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Jenga",
+    info: "CFNM 2026 - Jornada 22", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -171,
+    homeTeamId: "ligaDesportiva",
+    awayTeamId: "desportivoA",
+    homeScore: 2, // Only for live/finished
+    awayScore: 2,
+    date: "2026-10-18", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo  das Palmeiras",
+    info: "CFNM 2026 - Jornada 22", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+     {
+    id: -172,
+    homeTeamId: "juventusMacomba",
+    awayTeamId: "FCMataula",
+    homeScore: 1, // Only for live/finished
+    awayScore: 0,
+    date: "2026-10-18", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo  de Macomba",
+    info: "CFNM 2026 - Jornada 22", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+    {
+    id: -173,
+    homeTeamId: "CDMaxaquene",
+    awayTeamId: "PFCMussassa",
+    homeScore: 2, // Only for live/finished
+    awayScore: 2,
+    date: "2026-10-18", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo  de Batata",
+    info: "CFNM 2026 - Jornada 22", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+// ---------------------------- CFNP 2026 Round 23 ---------------------------------
+
+ {
+    id: -174,
+    homeTeamId: "FCMataula",
+    awayTeamId: "ligaDesportiva",
+    homeScore: 1, // Only for live/finished
+    awayScore: 1,
+    date: "2026-10-24", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo  de Mataula",
+    info: "CFNM 2026 - Jornada 23", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -175,
+    homeTeamId: "desportivoA",
+    awayTeamId: "benficaJenga",
+    homeScore: 4, // Only for live/finished
+    awayScore: 1,
+    date: "2026-10-24", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo das Palmeiras",
+    info: "CFNM 2026 - Jornada 23", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -176,
+    homeTeamId: "FCBatata",
+    awayTeamId: "escolaBola",
+    homeScore: 1, // Only for live/finished
+    awayScore: 0,
+    date: "2026-10-24", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Batata",
+    info: "CFNM 2026 - Jornada 23", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -177,
+    homeTeamId: "sportingMaluvane",
+    awayTeamId: "CDMaxaquene",
+    homeScore: 0, // Only for live/finished
+    awayScore: 0,
+    date: "2026-10-24", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Muzazayila Stadium",
+    info: "CFNM 2026 - Jornada 23", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+    {
+    id: -178,
+    homeTeamId: "PFCMussassa",
+    awayTeamId: "FCMahave",
+    homeScore: 4, // Only for live/finished
+    awayScore: 0,
+    date: "2026-10-25", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo das Palmeiras",
+    info: "CFNM 2026 - Jornada 23", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -179,
+    homeTeamId: "desportivoB",
+    awayTeamId: "primeiroMaio",
+    homeScore: 1, // Only for live/finished
+    awayScore: 3,
+    date: "2026-10-25", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Matasse",
+    info: "CFNM 2026 - Jornada 23", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -180,
+    homeTeamId: "sagradoCJesus",
+    awayTeamId: "costaSol",
+    homeScore: 8, // Only for live/finished
+    awayScore: 0,
+    date: "2026-10-25", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mataula",
+    info: "CFNM 2026 - Jornada 23", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -181,
+    homeTeamId: "sulSave",
+    awayTeamId: "juventusMacomba",
+    homeScore: 1, // Only for live/finished
+    awayScore: 1,
+    date: "2026-10-25", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Jenga",
+    info: "CFNM 2026 - Jornada 23", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+// ---------------------------- CFNP 2026 Round 24 ---------------------------------
+
+  {
+    id: -182,
+    homeTeamId: "juventusMacomba",
+    awayTeamId: "sagradoCJesus",
+    homeScore: 2, // Only for live/finished
+    awayScore: 1,
+    date: "2026-10-31", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Macomba",
+    info: "CFNM 2026 - Jornada 24", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+  {
+    id: -183,
+    homeTeamId: "FCBatata",
+    awayTeamId: "desportivoB",
+    homeScore: 1, // Only for live/finished
+    awayScore: 0,
+    date: "2026-10-31", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Macomba",
+    info: "CFNM 2026 - Jornada 24", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+  {
+    id: -184,
+    homeTeamId: "FCMahave",
+    awayTeamId: "sportingMaluvane",
+    homeScore: 1, // Only for live/finished
+    awayScore: 3,
+    date: "2026-10-31", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mahave",
+    info: "CFNM 2026 - Jornada 24", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -185,
+    homeTeamId: "CDMaxaquene",
+    awayTeamId: "primeiroMaio",
+    homeScore: 1, // Only for live/finished
+    awayScore: 3,
+    date: "2026-10-31", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo das Palmeiras",
+    info: "CFNM 2026 - Jornada 24", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -186,
+    homeTeamId: "escolaBola",
+    awayTeamId: "desportivoA",
+    homeScore: 1, // Only for live/finished
+    awayScore: 3,
+    date: "2026-11-01", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mataula",
+    info: "CFNM 2026 - Jornada 24", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -187,
+    homeTeamId: "benficaJenga",
+    awayTeamId: "FCMataula",
+    homeScore: 0, // Only for live/finished
+    awayScore: 1,
+    date: "2026-11-01", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Jenga",
+    info: "CFNM 2026 - Jornada 24", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -188,
+    homeTeamId: "ligaDesportiva",
+    awayTeamId: "sulSave",
+    homeScore: 3, // Only for live/finished
+    awayScore: 1,
+    date: "2026-11-01", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo das Palmeiras",
+    info: "CFNM 2026 - Jornada 24", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -188,
+    homeTeamId: "costaSol",
+    awayTeamId: "PFCMussassa",
+    homeScore: 0, // Only for live/finished
+    awayScore: 4,
+    date: "2026-11-01", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Doane",
+    info: "CFNM 2026 - Jornada 24", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+// ---------------------------- CFNP 2026 Round 25 ---------------------------------
+
+ {
+    id: -189,
+    homeTeamId: "sulSave",
+    awayTeamId: "benficaJenga",
+    homeScore: 2, // Only for live/finished
+    awayScore: 1,
+    date: "2026-11-14", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Jenga",
+    info: "CFNM 2026 - Jornada 25", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -190,
+    homeTeamId: "FCMataula",
+    awayTeamId: "escolaBola",
+    homeScore: 0, // Only for live/finished
+    awayScore: 1,
+    date: "2026-11-14", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mataula",
+    info: "CFNM 2026 - Jornada 25", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -191,
+    homeTeamId: "CDMaxaquene",
+    awayTeamId: "desportivoB",
+    homeScore: 1, // Only for live/finished
+    awayScore: 1,
+    date: "2026-11-14", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo das Palmeiras",
+    info: "CFNM 2026 - Jornada 25", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -192,
+    homeTeamId: "sportingMaluvane",
+    awayTeamId: "costaSol",
+    homeScore: 7, // Only for live/finished
+    awayScore: 1,
+    date: "2026-11-14", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Antigo Muzazayila Stadium",
+    info: "CFNM 2026 - Jornada 25", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+    {
+    id: -193,
+    homeTeamId: "primeiroMaio",
+    awayTeamId: "FCMahave",
+    homeScore: 3, // Only for live/finished
+    awayScore: 0,
+    date: "2026-11-14", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mussanga",
+    info: "CFNM 2026 - Jornada 25", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+  {
+    id: -193,
+    homeTeamId: "desportivoA",
+    awayTeamId: "FCBatata",
+    homeScore: 4, // Only for live/finished
+    awayScore: 0,
+    date: "2026-11-15", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Macomba",
+    info: "CFNM 2026 - Jornada 25", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -194,
+    homeTeamId: "PFCMussassa",
+    awayTeamId: "juventusMacomba",
+    homeScore: 0, // Only for live/finished
+    awayScore: 0,
+    date: "2026-11-15", // ISO Format
+    time: "15:00",
+    status: "postponed", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo das Palmeiras",
+    info: "CFNM 2026 - Jornada 25", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   {
+    id: -195,
+    homeTeamId: "sagradoCJesus",
+    awayTeamId: "ligaDesportiva",
+    homeScore: 2, // Only for live/finished
+    awayScore: 3,
+    date: "2026-11-15", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mataula",
+    info: "CFNM 2026 - Jornada 25", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+
+   // ---------------------------- CFNP 2026 Round 26 ---------------------------------
+   {
+    id: -196,
+    homeTeamId: "juventusMacomba",
+    awayTeamId: "sportingMaluvane",
+    homeScore: 0, // Only for live/finished
+    awayScore: 0,
+    date: "2026-11-21", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Macomba",
+    info: "CFNM 2026 - Jornada 26", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  }, {
+    id: -197,
+    homeTeamId: "costaSol",
+    awayTeamId: "primeiroMaio",
+    homeScore: 0, // Only for live/finished
+    awayScore: 4,
+    date: "2026-11-21", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mataula",
+    info: "CFNM 2026 - Jornada 26", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },{
+    id: -198,
+    homeTeamId: "benficaJenga",
+    awayTeamId: "sagradoCJesus",
+    homeScore: 0, // Only for live/finished
+    awayScore: 3,
+    date: "2026-11-21", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Jenga",
+    info: "CFNM 2026 - Jornada 26", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+  ,{
+    id: -199,
+    homeTeamId: "desportivoB",
+    awayTeamId: "desportivoA",
+    homeScore: 1, // Only for live/finished
+    awayScore: 3,
+    date: "2026-11-21", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Matasse",
+    info: "CFNM 2026 - Jornada 26", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },{
+    id: -200,
+    homeTeamId: "FCBatata",
+    awayTeamId: "FCMataula",
+    homeScore: 1, // Only for live/finished
+    awayScore: 1,
+    date: "2026-11-22", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Batata",
+    info: "CFNM 2026 - Jornada 26", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+  {
+    id: -201,
+    homeTeamId: "escolaBola",
+    awayTeamId: "sulSave",
+    homeScore: 3, // Only for live/finished
+    awayScore: 4,
+    date: "2026-11-22", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mataula",
+    info: "CFNM 2026 - Jornada 26", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+  {
+    id: -202,
+    homeTeamId: "FCMahave",
+    awayTeamId: "CDMaxaquene",
+    homeScore: 0, // Only for live/finished
+    awayScore: 4,
+    date: "2026-11-22", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mahave",
+    info: "CFNM 2026 - Jornada 26", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+  {
+    id: -203,
+    homeTeamId: "ligaDesportiva",
+    awayTeamId: "PFCMussassa",
+    homeScore: 3, // Only for live/finished
+    awayScore: 1,
+    date: "2026-11-22", // ISO Format
+    time: "15:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo das Palmeiras",
+    info: "CFNM 2026 - Jornada 26", // Optional extra info
+    competitionId: "novaMambone",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+   // ---------------------------- CFNP 2026 Round 27 ---------------------------------
+   // ---------------------------- CFNP 2026 Round 28 ---------------------------------
+ // ---------------------------- CFNP 2026 Round X ---------------------------------
+
+  // ligaDesportiva sportingMaluvane benficaJenga CDMaxaquene juventusMacomba sulSave PFCMussassa FCBatata desportivoA sagradoCJesus primeiroMaio FCMataula costaSol escolaBola FCMahave desportivoB
+
+  // Matasse das Palmeiras Macomba Mahave Chimunda Mussanga Muzazayila Stadium Jenga Batata Mataula Doane Mazive Stadium
 
   // ================================================================
   // ================ Jogos do "Campeonato FEMININO do Núcleo de Pande" ================
@@ -3523,12 +5064,12 @@ const matchesData = [
     id: 1.3,
     homeTeamId: "ondasSaberF",
     awayTeamId: "UDChimedjeF",
-    homeScore: 0, // Only for live/finished
+    homeScore: 3, // Only for live/finished
     awayScore: 0,
-    date: "2026-07-12", // ISO Format
+    date: "2026-08-29", // was postponed, og date: "2026-07-12",
     time: "07:00",
-    status: "postponed", // 'live' | 'finished' | 'upcoming' | canceled | postponed
-    venue: "Muzazayila Stadium",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Maluvane",
     info: "CFNP 2026 - Jornada 1", // Optional extra info
     competitionId: "pandeWomen",
     // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
@@ -3539,13 +5080,13 @@ const matchesData = [
     id: 1.4,
     homeTeamId: "FCSaveF",
     awayTeamId: "ESPandeF",
-    homeScore: 0, // Only for live/finished
+    homeScore: 3, // Only for live/finished
     awayScore: 0,
-    date: "2026-07-12", // ISO Format
+    date: "2026-08-29", // was postponed, og date: "2026-07-12",
     time: "07:00",
-    status: "postponed", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
     venue: "Campo de Save",
-    info: "CFNP 2026 - Jornada 1", // Optional extra info
+    info: "CFNP 2026 - Jornada 1 || F. de Comparência", // Optional extra info
     competitionId: "pandeWomen",
     // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
     homeScorers: [],
@@ -3570,15 +5111,15 @@ const matchesData = [
   // ---------------------------- CFNP 2026 Round 2 ---------------------------------
   {
     id: 1.6,
-    homeTeamId: "ESPandeF",
-    awayTeamId: "ondasSaberF",
-    homeScore: 0, // Only for live/finished
+    homeTeamId: "ondasSaberF",
+    awayTeamId: "ESPandeF",
+    homeScore: 8, // Only for live/finished
     awayScore: 0,
-    date: "2026-07-18", // ISO Format
+    date: "2026-09-19", // was postponed, og date: "2026-07-18",
     time: "14:30",
-    status: "postponed", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
     venue: "Campo Central de Pande",
-    info: "CFNP 2026 - Jornada 2", // Optional extra info
+    info: "CFNP 2026 - Jornada 2 || Toaca de Campo (Condições)", // Optional extra info
     competitionId: "pandeWomen",
     // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
     homeScorers: [],
@@ -3642,7 +5183,7 @@ const matchesData = [
     time: "14:30",
     status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
     venue: "Campo Central de Pande",
-    info: "CFNP 2026 - Jornada 2  || F. de Comparrência", // Optional extra info
+    info: "CFNP 2026 - Jornada 2  || F. de Comparência", // Optional extra info
     competitionId: "pandeWomen",
     // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
     homeScorers: [],
@@ -3670,10 +5211,10 @@ const matchesData = [
     homeTeamId: "realChibucaF",
     awayTeamId: "kakanavasFCF",
     homeScore: 0, // Only for live/finished
-    awayScore: 0,
-    date: "2026-07-25", // ISO Format
+    awayScore: 3,
+    date: "2026-09-29", // was postponed, og date: "2026-07-25",
     time: "14:30",
-    status: "postponed", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
     venue: "Campo de Mazino",
     info: "CFNP 2026 - Jornada 3", // Optional extra info
     competitionId: "pandeWomen",
@@ -3905,7 +5446,11 @@ const matchesData = [
     info: "CFNP 2026 - Jornada 6", // Optional extra info
     competitionId: "pandeWomen",
     // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
-    homeScorers: [],
+    homeScorers: [
+      "Emelina Constantino 2'",
+      "Flôtma Paulo 22'",
+      "Zulfa Alberto 29'",
+    ],
     awayScorers: [],
   },
   {
@@ -3921,7 +5466,7 @@ const matchesData = [
     info: "CFNP 2026 - Jornada 6", // Optional extra info
     competitionId: "pandeWomen",
     // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
-    homeScorers: [],
+    homeScorers: ["Lídia João 46'"],
     awayScorers: [],
   },
   {
@@ -3953,8 +5498,8 @@ const matchesData = [
     info: "CFNP 2026 - Jornada 6", // Optional extra info
     competitionId: "pandeWomen",
     // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
-    homeScorers: [],
-    awayScorers: [],
+    homeScorers: ["Verônica Alberto"],
+    awayScorers: ["Génia Bernardo"],
   },
   {
     id: 4.0,
@@ -3967,6 +5512,252 @@ const matchesData = [
     status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
     venue: "Campo de Mazino",
     info: "CFNP 2026 - Jornada 6", // Optional extra info
+    competitionId: "pandeWomen",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+
+  // ---------------------------- CFNP 2026 Round 7 ---------------------------------
+  {
+    id: 4.1,
+    homeTeamId: "teamBebadoF",
+    awayTeamId: "onzeIrmaosF",
+    homeScore: 1, // Only for live/finished
+    awayScore: 0,
+    date: "2026-08-22", // ISO Format
+    time: "07:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mazino",
+    info: "CFNP 2026 - Jornada 7", // Optional extra info
+    competitionId: "pandeWomen",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: ["Neima Muila"],
+    awayScorers: [],
+  },
+  {
+    id: 4.2,
+    homeTeamId: "associacaoDesportivaPandeF",
+    awayTeamId: "realChibucaF",
+    homeScore: 2, // Only for live/finished
+    awayScore: 0,
+    date: "2026-08-23", // ISO Format
+    time: "07:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo da Revolução",
+    info: "CFNP 2026 - Jornada 7", // Optional extra info
+    competitionId: "pandeWomen",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+  {
+    id: 4.3,
+    homeTeamId: "ondasSaberF",
+    awayTeamId: "rebentaFogoL",
+    homeScore: 4, // Only for live/finished
+    awayScore: 0,
+    date: "2026-08-23", // ISO Format
+    time: "07:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Maluvane",
+    info: "CFNP 2026 - Jornada 7", // Optional extra info
+    competitionId: "pandeWomen",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+  {
+    id: 4.4,
+    homeTeamId: "UDChimedjeF",
+    awayTeamId: "ESPandeF",
+    homeScore: 3, // Only for live/finished
+    awayScore: 0,
+    date: "2026-08-23", // ISO Format
+    time: "07:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Estádio da Luz",
+    info: "CFNP 2026 - Jornada 7", // Optional extra info
+    competitionId: "pandeWomen",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+  {
+    id: 4.5,
+    homeTeamId: "FCSaveF",
+    awayTeamId: "kakanavasFCF",
+    homeScore: 0, // Only for live/finished
+    awayScore: 0,
+    date: "2026-08-23", // ISO Format
+    time: "07:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Save",
+    info: "CFNP 2026 - Jornada 7", // Optional extra info
+    competitionId: "pandeWomen",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+
+  // ---------------------------- CFNP 2026 Round 8 ---------------------------------
+  {
+    id: 4.6,
+    homeTeamId: "kakanavasFCF",
+    awayTeamId: "ESPandeF",
+    homeScore: 6, // Only for live/finished
+    awayScore: 0,
+    date: "2026-09-05", // ISO Format
+    time: "07:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo Central de Pande",
+    info: "CFNP 2026 - Jornada 8", // Optional extra info
+    competitionId: "pandeWomen",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: ["Équia Bento 4'","Mariana P. (34', 46', 50', 69')","Angelina Tomás 41'"],
+    awayScorers: [],
+  },
+  {
+    id: 4.7,
+    homeTeamId: "rebentaFogoL",
+    awayTeamId: "FCSaveF",
+    homeScore: 2, // Only for live/finished
+    awayScore: 0,
+    date: "2026-09-05", // ISO Format
+    time: "07:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mazino",
+    info: "CFNP 2026 - Jornada 8", // Optional extra info
+    competitionId: "pandeWomen",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: ["Verônica", "Eusêbia"],
+    awayScorers: [],
+  },
+  {
+    id: 4.8,
+    homeTeamId: "realChibucaF",
+    awayTeamId: "ondasSaberF",
+    homeScore: 1, // Only for live/finished
+    awayScore: 5,
+    date: "2026-09-06", // ISO Format
+    time: "07:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mazino",
+    info: "CFNP 2026 - Jornada 8", // Optional extra info
+    competitionId: "pandeWomen",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: ["Zulfa Alberto 63'"],
+    awayScorers: ["Eva 4'","Anastância (20', 60')","Romáica 24'", "Laurina 78'"],
+  },
+  {
+    id: 4.9,
+    homeTeamId: "onzeIrmaosF",
+    awayTeamId: "associacaoDesportivaPandeF",
+    homeScore: 1, // Only for live/finished
+    awayScore: 0,
+    date: "2026-09-06", // ISO Format
+    time: "07:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Colonga",
+    info: "CFNP 2026 - Jornada 8", // Optional extra info
+    competitionId: "pandeWomen",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: ["Marlene"],
+    awayScorers: [],
+  },
+  {
+    id: 5.0,
+    homeTeamId: "UDChimedjeF",
+    awayTeamId: "teamBebadoF",
+    homeScore: 0, // Only for live/finished
+    awayScore: 1,
+    date: "2026-09-06", // ISO Format
+    time: "07:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Estádio da Luz",
+    info: "CFNP 2026 - Jornada 8", // Optional extra info
+    competitionId: "pandeWomen",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: ["Maria (P)"],
+  },
+
+  // ---------------------------- CFNP 2026 Round 9 ---------------------------------
+  {
+    id: 5.1,
+    homeTeamId: "ondasSaberF",
+    awayTeamId: "kakanavasFCF",
+    homeScore: 3, // Only for live/finished
+    awayScore: 0,
+    date: "2026-09-12", // ISO Format
+    time: "07:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Maluvane",
+    info: "CFNP 2026 - Jornada 9", // Optional extra info
+    competitionId: "pandeWomen",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+  {
+    id: 5.2,
+    homeTeamId: "realChibucaF",
+    awayTeamId: "onzeIrmaosF",
+    homeScore: 7, // Only for live/finished
+    awayScore: 0,
+    date: "2026-09-12", // ISO Format
+    time: "07:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Mazino",
+    info: "CFNP 2026 - Jornada 9", // Optional extra info
+    competitionId: "pandeWomen",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: ["Zulfa A. (07', 37', 49', 51', 70')","Flôtma Paulo 32'","Emelina Constatino 56'"],
+    awayScorers: [],
+  },
+  {
+    id: 5.3,
+    homeTeamId: "associacaoDesportivaPandeF",
+    awayTeamId: "rebentaFogoL",
+    homeScore: 0, // Only for live/finished
+    awayScore: 0,
+    date: "2026-09-12", // ISO Format
+    time: "07:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo da Revolução",
+    info: "CFNP 2026 - Jornada 9", // Optional extra info
+    competitionId: "pandeWomen",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+  {
+    id: 5.4,
+    homeTeamId: "ESPandeF",
+    awayTeamId: "teamBebadoF",
+    homeScore: 0, // Only for live/finished
+    awayScore: 0,
+    date: "2026-09-13", // ISO Format
+    time: "07:00",
+    status: "postponed", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo Central de Pande",
+    info: "CFNP 2026 - Jornada 9", // Optional extra info
+    competitionId: "pandeWomen",
+    // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
+    homeScorers: [],
+    awayScorers: [],
+  },
+  {
+    id: 5.5,
+    homeTeamId: "FCSaveF",
+    awayTeamId: "UDChimedjeF",
+    homeScore: 3, // Only for live/finished
+    awayScore: 0,
+    date: "2026-09-19", // was postponed, og date: "2026-09-13",
+    time: "07:00",
+    status: "finished", // 'live' | 'finished' | 'upcoming' | canceled | postponed
+    venue: "Campo de Save",
+    info: "CFNP 2026 - Jornada 9 || F. de Comparência", // Optional extra info
     competitionId: "pandeWomen",
     // Note:  Store as Array of Strings; You can still keep "(2)" for multiple goals if you want strict string display
     homeScorers: [],
