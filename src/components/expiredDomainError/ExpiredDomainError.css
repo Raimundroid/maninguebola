@@ -1,0 +1,27 @@
+.expiredDomainError-container {
+  /* max-width: var(--page-max-width); */
+  /* padding: 48px; */
+  /* text-align: center; */
+  min-height: 100vh;
+  background: rgb(232, 108, 108);
+  /* color: var(--error); */
+
+  display: grid;
+  place-content: center;
+}
+
+.expiredDomainError-container h1 {
+  font-size: 1.8rem;
+  text-align: center;
+   color: blue;
+}
+.expiredDomainError-container h2 {
+  font-size: 5rem;
+  text-align: center;
+  color: red;
+}
+.expiredDomainError-container h3 {
+  font-size: 1rem;
+  text-align: center;
+  color: black;
+}

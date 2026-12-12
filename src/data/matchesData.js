@@ -1672,7 +1672,7 @@ const matchesData = [
     awayScorers: ["Obadias (9',20')"], */
   },
     {
-    id: 83,
+    id: 84,
     homeTeamId: "machacameFC",
     awayTeamId: "UDMaluvane",
     homeScore: 1, // Only for live/finished
@@ -1688,7 +1688,7 @@ const matchesData = [
     awayScorers: ["Obadias (9',20')"], */
   },
    // ---------------------------- CNP 2026 Round 15 ---------------------------------
-   
+
     // ---------------------------- CNP 2026 Round 16 ---------------------------------
      // ---------------------------- CNP 2026 Round 17 ---------------------------------
       // ---------------------------- CNP 2026 Round 18 ---------------------------------
@@ -4743,7 +4743,7 @@ const matchesData = [
     awayScorers: [],
   },
    {
-    id: -188,
+    id: -189,
     homeTeamId: "costaSol",
     awayTeamId: "PFCMussassa",
     homeScore: 0, // Only for live/finished
@@ -4761,7 +4761,7 @@ const matchesData = [
 // ---------------------------- CFNP 2026 Round 25 ---------------------------------
 
  {
-    id: -189,
+    id: -190,
     homeTeamId: "sulSave",
     awayTeamId: "benficaJenga",
     homeScore: 2, // Only for live/finished
@@ -4777,7 +4777,7 @@ const matchesData = [
     awayScorers: [],
   },
    {
-    id: -190,
+    id: -191,
     homeTeamId: "FCMataula",
     awayTeamId: "escolaBola",
     homeScore: 0, // Only for live/finished
@@ -4793,7 +4793,7 @@ const matchesData = [
     awayScorers: [],
   },
    {
-    id: -191,
+    id: -192,
     homeTeamId: "CDMaxaquene",
     awayTeamId: "desportivoB",
     homeScore: 1, // Only for live/finished
@@ -4809,7 +4809,7 @@ const matchesData = [
     awayScorers: [],
   },
    {
-    id: -192,
+    id: -193,
     homeTeamId: "sportingMaluvane",
     awayTeamId: "costaSol",
     homeScore: 7, // Only for live/finished
@@ -4825,7 +4825,7 @@ const matchesData = [
     awayScorers: [],
   },
     {
-    id: -193,
+    id: -194,
     homeTeamId: "primeiroMaio",
     awayTeamId: "FCMahave",
     homeScore: 3, // Only for live/finished
@@ -4841,7 +4841,7 @@ const matchesData = [
     awayScorers: [],
   },
   {
-    id: -193,
+    id: -195,
     homeTeamId: "desportivoA",
     awayTeamId: "FCBatata",
     homeScore: 4, // Only for live/finished
@@ -4857,7 +4857,7 @@ const matchesData = [
     awayScorers: [],
   },
    {
-    id: -194,
+    id: -196,
     homeTeamId: "PFCMussassa",
     awayTeamId: "juventusMacomba",
     homeScore: 0, // Only for live/finished
@@ -4873,7 +4873,7 @@ const matchesData = [
     awayScorers: [],
   },
    {
-    id: -195,
+    id: -197,
     homeTeamId: "sagradoCJesus",
     awayTeamId: "ligaDesportiva",
     homeScore: 2, // Only for live/finished
@@ -4891,7 +4891,7 @@ const matchesData = [
 
    // ---------------------------- CFNP 2026 Round 26 ---------------------------------
    {
-    id: -196,
+    id: -198,
     homeTeamId: "juventusMacomba",
     awayTeamId: "sportingMaluvane",
     homeScore: 0, // Only for live/finished
@@ -4906,7 +4906,7 @@ const matchesData = [
     homeScorers: [],
     awayScorers: [],
   }, {
-    id: -197,
+    id: -199,
     homeTeamId: "costaSol",
     awayTeamId: "primeiroMaio",
     homeScore: 0, // Only for live/finished
@@ -4921,7 +4921,7 @@ const matchesData = [
     homeScorers: [],
     awayScorers: [],
   },{
-    id: -198,
+    id: -200,
     homeTeamId: "benficaJenga",
     awayTeamId: "sagradoCJesus",
     homeScore: 0, // Only for live/finished
@@ -4937,7 +4937,7 @@ const matchesData = [
     awayScorers: [],
   },
   ,{
-    id: -199,
+    id: -201,
     homeTeamId: "desportivoB",
     awayTeamId: "desportivoA",
     homeScore: 1, // Only for live/finished
@@ -4952,7 +4952,7 @@ const matchesData = [
     homeScorers: [],
     awayScorers: [],
   },{
-    id: -200,
+    id: -202,
     homeTeamId: "FCBatata",
     awayTeamId: "FCMataula",
     homeScore: 1, // Only for live/finished
@@ -4968,7 +4968,7 @@ const matchesData = [
     awayScorers: [],
   },
   {
-    id: -201,
+    id: -203,
     homeTeamId: "escolaBola",
     awayTeamId: "sulSave",
     homeScore: 3, // Only for live/finished
@@ -4984,7 +4984,7 @@ const matchesData = [
     awayScorers: [],
   },
   {
-    id: -202,
+    id: -204,
     homeTeamId: "FCMahave",
     awayTeamId: "CDMaxaquene",
     homeScore: 0, // Only for live/finished
@@ -5000,7 +5000,7 @@ const matchesData = [
     awayScorers: [],
   },
   {
-    id: -203,
+    id: -205,
     homeTeamId: "ligaDesportiva",
     awayTeamId: "PFCMussassa",
     homeScore: 3, // Only for live/finished

@@ -23,6 +23,8 @@ import PlayerDetailPage from "./pages/PlayerDetailPage/PlayerDetailPage.jsx";
 
 import AboutPage from "./pages/AboutPage/AboutPage.jsx";
 
+import ExpiredDomainError from "./components/expiredDomainError/ExpiredDomainError.jsx";
+
 import ReactGA from "react-ga4";
 
 const MEASUREMENT_ID = "G-MPT58VN5EM";
@@ -369,122 +371,126 @@ function App() {
   // ===============================================
   // Now your components have everything they need!
   return (
-    // ============================================
-    // PROVIDER HIERARCHY
-    // ============================================
-    // Providers must wrap the components that need them.
-    // Order matters: outer providers are accessible to inner ones.
-    //
-    // ThemeProvider: Makes theme available everywhere
-    // BrowserRouter: Makes routing work everywhere
+    // // ============================================
+    // // PROVIDER HIERARCHY
+    // // ============================================
+    // // Providers must wrap the components that need them.
+    // // Order matters: outer providers are accessible to inner ones.
+    // //
+    // // ThemeProvider: Makes theme available everywhere
+    // // BrowserRouter: Makes routing work everywhere
 
-    // <ThemeProvider>
-    <BrowserRouter>
-      {/* This component tracks every route change */}
-      <PageViewTracker />
-      <ScrollToTop /> {/* This fixes all navigation scrolling */}
-      <div>
-        <Navbar />
+    // // <ThemeProvider>
+    // <BrowserRouter>
+    //   {/* This component tracks every route change */}
+    //   <PageViewTracker />
+    //   <ScrollToTop /> {/* This fixes all navigation scrolling */}
+    //   <div>
+    //     <Navbar />
 
-        <main>
-          <Routes>
-            {/* 🟢 CRITICAL: Define the dynamic route with ':id' */}
-            <Route
-              path="/jogadores/:playerId"
-              element={
-                <PlayerDetailPage
-                  // players={players}
-                  // matches={matchesData}
-                  // teams={teams}
-                  matches={enrichedMatches}
-                  players={enrichedPlayers}
-                />
-              }
-            />
-            <Route
-              path="/"
-              element={
-                <>
-                  {/* Hero component - only on home page */}
-                  <Hero />
-                  <Homepage
-                    matches={enrichedMatches}
-                    /*matches={matchesData}*/ stats={statsData}
-                  />
-                </>
-              }
-            />
-            <Route
-              path="/jogos"
-              element={
-                <MatchesPage
-                  matches={enrichedMatches}
-                  /*matches={matchesData}*/
-                />
-              }
-            />
-            <Route
-              path="/jogadores"
-              element={
-                <PlayersPage
-                  players={enrichedPlayers} /*players={players} teams={teams}*/
-                />
-              }
-            />
-            <Route
-              path="/classificacao"
-              element={
-                <StandingsPage
-                  /*standings={enrichedTeams}*/ standings={standingsData}
-                />
-              }
-            />
-            <Route
-              path="/estatisticas"
-              element={
-                <StatisticsPage
-                  players={enrichedPlayers}
-                  teams={enrichedTeams}
-                  selectedCompetition={selectedCompetition}
-                  onCompetitionChange={setSelectedCompetition}
-                />
-              }
-            />
-            <Route
-              path="/equipas"
-              element={<TeamsPage /*teams={teams}*/ teams={enrichedTeams} />}
-            />
-            {/* Team detail page - shows at "/teams/eagles", "/teams/lions", etc.
-                :id is a URL parameter - accessible via useParams() hook */}
-            <Route
-              path="/equipas/:teamId"
-              element={
-                <TeamDetailPage
-                  teams={enrichedTeams} //teams + standings
-                  players={enrichedPlayers} //players + teams
-                  matches={enrichedMatches} //matches + teams + standings
-                  //standings={enrichedTeams}//not-needed
-                />
-              }
-            />
-            <Route path="/sobre" element={<AboutPage />} />
+    //     <main>
+    //       <Routes>
+    //         {/* 🟢 CRITICAL: Define the dynamic route with ':id' */}
+    //         <Route
+    //           path="/jogadores/:playerId"
+    //           element={
+    //             <PlayerDetailPage
+    //               // players={players}
+    //               // matches={matchesData}
+    //               // teams={teams}
+    //               matches={enrichedMatches}
+    //               players={enrichedPlayers}
+    //             />
+    //           }
+    //         />
+    //         <Route
+    //           path="/"
+    //           element={
+    //             <>
+    //               {/* Hero component - only on home page */}
+    //               <Hero />
+    //               <Homepage
+    //                 matches={enrichedMatches}
+    //                 /*matches={matchesData}*/ stats={statsData}
+    //               />
+    //             </>
+    //           }
+    //         />
+    //         <Route
+    //           path="/jogos"
+    //           element={
+    //             <MatchesPage
+    //               matches={enrichedMatches}
+    //               /*matches={matchesData}*/
+    //             />
+    //           }
+    //         />
+    //         <Route
+    //           path="/jogadores"
+    //           element={
+    //             <PlayersPage
+    //               players={enrichedPlayers} /*players={players} teams={teams}*/
+    //             />
+    //           }
+    //         />
+    //         <Route
+    //           path="/classificacao"
+    //           element={
+    //             <StandingsPage
+    //               /*standings={enrichedTeams}*/ standings={standingsData}
+    //             />
+    //           }
+    //         />
+    //         <Route
+    //           path="/estatisticas"
+    //           element={
+    //             <StatisticsPage
+    //               players={enrichedPlayers}
+    //               teams={enrichedTeams}
+    //               selectedCompetition={selectedCompetition}
+    //               onCompetitionChange={setSelectedCompetition}
+    //             />
+    //           }
+    //         />
+    //         <Route
+    //           path="/equipas"
+    //           element={<TeamsPage /*teams={teams}*/ teams={enrichedTeams} />}
+    //         />
+    //         {/* Team detail page - shows at "/teams/eagles", "/teams/lions", etc.
+    //             :id is a URL parameter - accessible via useParams() hook */}
+    //         <Route
+    //           path="/equipas/:teamId"
+    //           element={
+    //             <TeamDetailPage
+    //               teams={enrichedTeams} //teams + standings
+    //               players={enrichedPlayers} //players + teams
+    //               matches={enrichedMatches} //matches + teams + standings
+    //               //standings={enrichedTeams}//not-needed
+    //             />
+    //           }
+    //         />
+    //         <Route path="/sobre" element={<AboutPage />} />
 
-            <Route path="/contacto" element={<ContactPage />} />
+    //         <Route path="/contacto" element={<ContactPage />} />
 
-            <Route
-              path="/politica-privacidade"
-              element={<PrivacyPolicyPage />}
-            />
+    //         <Route
+    //           path="/politica-privacidade"
+    //           element={<PrivacyPolicyPage />}
+    //         />
 
-            {/* 404 - Catch all unmatched routes */}
-            <Route path="*" element={<Error404 />} />
-          </Routes>
-        </main>
+    //         {/* 404 - Catch all unmatched routes */}
+    //         <Route path="*" element={<Error404 />} />
+    //       </Routes>
+    //     </main>
 
-        <Footer />
-      </div>
-    </BrowserRouter>
-    // </ThemeProvider>
+    //     <Footer />
+    //   </div>
+    // </BrowserRouter>
+    // // </ThemeProvider>
+
+    <main>
+      <ExpiredDomainError />
+    </main>
   );
 }
 
